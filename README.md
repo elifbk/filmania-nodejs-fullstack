@@ -60,7 +60,7 @@ filmania/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/elifbk/filmania.git
+git clone https://github.com/elifbk/filmania-nodejs-fullstack.git
 ```
 
 ### 2. Install dependencies
